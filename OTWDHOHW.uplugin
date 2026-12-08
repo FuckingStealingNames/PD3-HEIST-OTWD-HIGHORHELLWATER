@@ -5,7 +5,7 @@
 	"FriendlyName": "Hell or High Water",
 	"Description": "OTWD map",
 	"Category": "Modding",
-	"CreatedBy": "",
+	"CreatedBy": "Nick",
 	"CreatedByURL": "",
 	"DocsURL": "",
 	"MarketplaceURL": "",
@@ -21,11 +21,14 @@
 			"SemVersion": "EA_0.1.6"
 		}
 	],
-	"ModAuthors": [],
+	"ModAuthors": [
+		"Nick",
+		"braidy08"
+	],
 	"ModPageURL": "",
 	"EnabledByDefault": true,
 	"SemVersion": "1.0.0",
 	"ModLoaderVersion": "EA_0.1.6",
-	"ModEnvironment": "Client",
+	"ModEnvironment": "Both",
 	"RequiredOnRemote": false
 }

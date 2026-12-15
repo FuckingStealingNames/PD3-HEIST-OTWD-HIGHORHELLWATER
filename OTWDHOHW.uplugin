@@ -28,7 +28,7 @@
 	"ModPageURL": "",
 	"EnabledByDefault": true,
 	"SemVersion": "1.0.0",
-	"ModLoaderVersion": "EA_0.1.6",
+	"ModLoaderVersion": "EA_0.1.7",
 	"ModEnvironment": "Both",
 	"RequiredOnRemote": false
 }
